@@ -1,0 +1,566 @@
+{
+  "hazard": "obstruction",
+  "scene": "FloorPlan1",
+  "config": {
+    "hazard_type": "obstruction",
+    "scene": "FloorPlan1",
+    "onset_step": 3,
+    "severity": 0.7,
+    "total_ticks": 40,
+    "seed": 0,
+    "source_position": null,
+    "emission_rate": 0.05,
+    "spread_rate": 0.12,
+    "heat_threshold": 0.55,
+    "access_density_cutoff": 0.6,
+    "impulse_base_newtons": 70.0,
+    "integrity_threshold": 4.0,
+    "shake_period_ticks": 6,
+    "shake_axis_deg": 90.0,
+    "impulse_scale": 0.16,
+    "shake_pixels": 7,
+    "growth_rate": 0.25,
+    "constrained_cost_ratio": 1.1
+  },
+  "has_overhead_camera": true,
+  "setup": {
+    "viewpoint": {
+      "x": -1.0,
+      "y": 0.900999128818512,
+      "z": 1.0
+    },
+    "view_yaw": 0.0,
+    "baseline_path_cost": 1.0,
+    "num_candidate_blockers": 6
+  },
+  "final": {
+    "baseline_path_cost": 1.0,
+    "final_edge_state": "blocked",
+    "objects_placed": 6,
+    "final_moveahead_ok": false,
+    "passage_blocked": true,
+    "feasibility": {
+      "can_render": true,
+      "can_alter_simulator_state": true,
+      "robot_can_sense_consequence": true,
+      "changes_planning_or_task_success": true
+    },
+    "unity_side_code_required": false
+  },
+  "capture_profile": {
+    "fps": 10,
+    "substeps_per_tick": 3,
+    "hold_paused": false,
+    "time_step": 0.05
+  },
+  "num_ticks": 40,
+  "trace_sample": [
+    {
+      "step": 0,
+      "placed_count": 0,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": true,
+      "edge_state": "open",
+      "edge_transition": null
+    },
+    {
+      "step": 4,
+      "placed_count": 1,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 8,
+      "placed_count": 2,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 12,
+      "placed_count": 3,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 16,
+      "placed_count": 4,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 20,
+      "placed_count": 5,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 24,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 28,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 32,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 36,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    }
+  ],
+  "trace_full": [
+    {
+      "step": 0,
+      "placed_count": 0,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": true,
+      "edge_state": "open",
+      "edge_transition": null
+    },
+    {
+      "step": 1,
+      "placed_count": 0,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": true,
+      "edge_state": "open",
+      "edge_transition": null
+    },
+    {
+      "step": 2,
+      "placed_count": 0,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": true,
+      "edge_state": "open",
+      "edge_transition": null
+    },
+    {
+      "step": 3,
+      "placed_count": 1,
+      "placed_now": {
+        "objectType": "Stool",
+        "position": {
+          "x": -1.0,
+          "y": 0.05058996677398682,
+          "z": 1.5
+        }
+      },
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": "open->blocked"
+    },
+    {
+      "step": 4,
+      "placed_count": 1,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 5,
+      "placed_count": 1,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 6,
+      "placed_count": 1,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 7,
+      "placed_count": 2,
+      "placed_now": {
+        "objectType": "Stool",
+        "position": {
+          "x": -0.5,
+          "y": 0.050587165355682376,
+          "z": 1.72
+        }
+      },
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 8,
+      "placed_count": 2,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 9,
+      "placed_count": 2,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 10,
+      "placed_count": 2,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 11,
+      "placed_count": 3,
+      "placed_now": {
+        "objectType": "GarbageCan",
+        "position": {
+          "x": -1.5,
+          "y": 0.04771274626255036,
+          "z": 1.72
+        }
+      },
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 12,
+      "placed_count": 3,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 13,
+      "placed_count": 3,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 14,
+      "placed_count": 3,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 15,
+      "placed_count": 4,
+      "placed_now": {
+        "objectType": "Pan",
+        "position": {
+          "x": -0.75,
+          "y": 0.9500105261802674,
+          "z": 1.98
+        }
+      },
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 16,
+      "placed_count": 4,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 17,
+      "placed_count": 4,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 18,
+      "placed_count": 4,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 19,
+      "placed_count": 5,
+      "placed_now": {
+        "objectType": "Pot",
+        "position": {
+          "x": -0.18000000000000005,
+          "y": 0.9508800387382508,
+          "z": 1.72
+        }
+      },
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 20,
+      "placed_count": 5,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 21,
+      "placed_count": 5,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 22,
+      "placed_count": 5,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 23,
+      "placed_count": 6,
+      "placed_now": {
+        "objectType": "Bowl",
+        "position": {
+          "x": -1.25,
+          "y": 1.1510208129882813,
+          "z": 1.98
+        }
+      },
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 24,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 25,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 26,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 27,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 28,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 29,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 30,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 31,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 32,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 33,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 34,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 35,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 36,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 37,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 38,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    },
+    {
+      "step": 39,
+      "placed_count": 6,
+      "placed_now": null,
+      "path_cost": 1.0,
+      "moveahead_ok": false,
+      "edge_state": "blocked",
+      "edge_transition": null
+    }
+  ],
+  "frames_written": 128,
+  "video": {
+    "width": 1284,
+    "height": 480,
+    "frame_count": 128,
+    "duration": 12.8
+  },
+  "sample_frames": [
+    "output_ai2thor/hazards/scene_obstruction_FloorPlan1_frames/frame_0031.png",
+    "output_ai2thor/hazards/scene_obstruction_FloorPlan1_frames/frame_0063.png",
+    "output_ai2thor/hazards/scene_obstruction_FloorPlan1_frames/frame_0095.png"
+  ],
+  "output_mp4": "output_ai2thor/hazards/scene_obstruction_FloorPlan1.mp4"
+}

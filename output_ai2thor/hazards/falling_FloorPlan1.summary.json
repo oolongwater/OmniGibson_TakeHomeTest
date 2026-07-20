@@ -1,0 +1,128 @@
+{
+  "demo": "falling_impact",
+  "scene": "FloorPlan1",
+  "physics_backend": "Unity PhysX via PausePhysicsAutoSim + AdvancePhysicsStep",
+  "physics_timestep_s": 0.05,
+  "picked_object_ids": [
+    "Apple|-00.47|+01.15|+00.48"
+  ],
+  "drop_results": [
+    {
+      "success": true,
+      "error": ""
+    },
+    {
+      "objectType": "Pan",
+      "action": "TouchThenApplyForce",
+      "success": false
+    },
+    {
+      "objectType": "Pot",
+      "action": "TouchThenApplyForce",
+      "success": false
+    }
+  ],
+  "break_result": {
+    "objectType": "Bottle",
+    "success": true,
+    "error": ""
+  },
+  "state_changes": [
+    {
+      "objectId": "Apple|-00.47|+01.15|+00.48",
+      "objectType": "Apple",
+      "position_delta_m": 1.4641,
+      "before": {
+        "objectType": "Apple",
+        "name": "Apple_3fef4551",
+        "x": -0.465153306722641,
+        "y": 1.1512254476547241,
+        "z": 0.47573748230934143,
+        "isMoving": false,
+        "isBroken": false,
+        "visible": false
+      },
+      "after": {
+        "objectType": "Apple",
+        "name": "Apple_3fef4551",
+        "x": -1.276778221130371,
+        "y": 0.05122525617480278,
+        "z": 1.0,
+        "isMoving": false,
+        "isBroken": false,
+        "visible": false
+      }
+    },
+    {
+      "objectId": "DishSponge|-01.94|+00.75|-01.71",
+      "objectType": "DishSponge",
+      "position_delta_m": 0.5918,
+      "before": {
+        "objectType": "DishSponge",
+        "name": "DishSponge_2f93679b",
+        "x": -1.9376826286315918,
+        "y": 0.7303617596626282,
+        "z": -1.7105848789215088,
+        "isMoving": false,
+        "isBroken": false,
+        "visible": false
+      },
+      "after": {
+        "objectType": "DishSponge",
+        "name": "DishSponge_2f93679b",
+        "x": -1.8521978855133057,
+        "y": 0.14490029215812683,
+        "z": -1.7209992408752441,
+        "isMoving": false,
+        "isBroken": false,
+        "visible": false
+      }
+    },
+    {
+      "objectId": "Bottle|+01.54|+00.89|-02.54",
+      "objectType": "Bottle",
+      "position_delta_m": 0.0,
+      "before": {
+        "objectType": "Bottle",
+        "name": "Bottle_4e73f712",
+        "x": 1.5399922132492065,
+        "y": 0.8861544132232666,
+        "z": -2.5399672985076904,
+        "isMoving": false,
+        "isBroken": false,
+        "visible": false
+      },
+      "after": {
+        "objectType": "Bottle",
+        "name": "Bottle_4e73f712",
+        "x": 1.5399898290634155,
+        "y": 0.8861542344093323,
+        "z": -2.5399627685546875,
+        "isMoving": false,
+        "isBroken": true,
+        "visible": false
+      }
+    }
+  ],
+  "num_state_changes": 3,
+  "feasibility": {
+    "can_render": true,
+    "can_alter_simulator_state": true,
+    "robot_can_sense_consequence": true,
+    "changes_planning_or_task_success": true
+  },
+  "unity_side_code_required": false,
+  "frames_written": 54,
+  "video": {
+    "width": 640,
+    "height": 480,
+    "frame_count": 54,
+    "duration": 5.4
+  },
+  "sample_frames": [
+    "output_ai2thor/hazards/falling_FloorPlan1_frames/frame_0012.png",
+    "output_ai2thor/hazards/falling_FloorPlan1_frames/frame_0026.png",
+    "output_ai2thor/hazards/falling_FloorPlan1_frames/frame_0039.png"
+  ],
+  "output_mp4": "output_ai2thor/hazards/falling_FloorPlan1.mp4"
+}

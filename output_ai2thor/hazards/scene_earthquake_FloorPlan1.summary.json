@@ -1,0 +1,855 @@
+{
+  "hazard": "earthquake",
+  "scene": "FloorPlan1",
+  "config": {
+    "hazard_type": "earthquake",
+    "scene": "FloorPlan1",
+    "onset_step": 3,
+    "severity": 0.7,
+    "total_ticks": 40,
+    "seed": 0,
+    "source_position": null,
+    "emission_rate": 0.05,
+    "spread_rate": 0.12,
+    "heat_threshold": 0.55,
+    "access_density_cutoff": 0.6,
+    "impulse_base_newtons": 70.0,
+    "integrity_threshold": 4.0,
+    "shake_period_ticks": 6,
+    "shake_axis_deg": 90.0,
+    "impulse_scale": 0.16,
+    "shake_pixels": 7,
+    "growth_rate": 0.25,
+    "constrained_cost_ratio": 1.1
+  },
+  "has_overhead_camera": true,
+  "setup": {
+    "num_movable": 38,
+    "reachable_before": 1007,
+    "viewpoint": {
+      "x": 1.6000001430511475,
+      "y": 0.900999128818512,
+      "z": -1.7999999523162842
+    },
+    "view_yaw": 270.0,
+    "viewpoint_score": 8.3935
+  },
+  "final": {
+    "reachable_before": 1007,
+    "reachable_after": 1001,
+    "broken_object_ids": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "Cup|+00.37|+01.64|-02.58",
+      "Egg|-02.04|+00.81|+01.24"
+    ],
+    "num_state_changes": 25,
+    "state_changes": [
+      {
+        "objectId": "CreditCard|-00.46|+01.10|+00.87",
+        "objectType": "CreditCard",
+        "position_delta_m": 2.6236,
+        "before": {
+          "objectType": "CreditCard",
+          "name": "CreditCard_5e829d70",
+          "x": -0.4636646807193756,
+          "y": 1.1003447771072388,
+          "z": 0.8652696013450623,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "CreditCard",
+          "name": "CreditCard_5e829d70",
+          "x": -1.8952350616455078,
+          "y": 0.12090583145618439,
+          "z": -1.103081226348877,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Spatula|+00.38|+00.91|-02.33",
+        "objectType": "Spatula",
+        "position_delta_m": 1.3301,
+        "before": {
+          "objectType": "Spatula",
+          "name": "Spatula_6667745e",
+          "x": 0.38115352392196655,
+          "y": 0.9074124693870544,
+          "z": -2.332986354827881,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Spatula",
+          "name": "Spatula_6667745e",
+          "x": 0.5976585745811462,
+          "y": 0.007406591437757015,
+          "z": -1.3779047727584839,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": true
+        }
+      },
+      {
+        "objectId": "PaperTowelRoll|-02.06|+01.01|-00.81",
+        "objectType": "PaperTowelRoll",
+        "position_delta_m": 1.1556,
+        "before": {
+          "objectType": "PaperTowelRoll",
+          "name": "PaperTowelRoll_511cdc3f",
+          "x": -2.062804698944092,
+          "y": 1.0074621438980103,
+          "z": -0.8149105906486511,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "PaperTowelRoll",
+          "name": "PaperTowelRoll_511cdc3f",
+          "x": -1.834519624710083,
+          "y": 0.1517554372549057,
+          "z": -1.5572235584259033,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Tomato|-00.39|+01.14|-00.81",
+        "objectType": "Tomato",
+        "position_delta_m": 1.1504,
+        "before": {
+          "objectType": "Tomato",
+          "name": "Tomato_caaae6b0",
+          "x": -0.3850533664226532,
+          "y": 1.137034296989441,
+          "z": -0.8119567632675171,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Tomato",
+          "name": "Tomato_caaae6b0",
+          "x": -0.43239670991897583,
+          "y": 0.03728222846984863,
+          "z": -1.146093487739563,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Bottle|+01.54|+00.89|-02.54",
+        "objectType": "Bottle",
+        "position_delta_m": 0.9041,
+        "before": {
+          "objectType": "Bottle",
+          "name": "Bottle_4e73f712",
+          "x": 1.5399922132492065,
+          "y": 0.8861544132232666,
+          "z": -2.5399672985076904,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Bottle",
+          "name": "Bottle_4e73f712",
+          "x": 1.3772549629211426,
+          "y": 0.054145779460668564,
+          "z": -2.2259020805358887,
+          "isMoving": false,
+          "isBroken": true,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Lettuce|-01.81|+00.97|-00.94",
+        "objectType": "Lettuce",
+        "position_delta_m": 0.8372,
+        "before": {
+          "objectType": "Lettuce",
+          "name": "Lettuce_2d8f3ab9",
+          "x": -1.8069735765457153,
+          "y": 0.9737631678581238,
+          "z": -0.9429911375045776,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Lettuce",
+          "name": "Lettuce_2d8f3ab9",
+          "x": -1.7397466897964478,
+          "y": 0.19473281502723694,
+          "z": -1.2422336339950562,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "DishSponge|-01.94|+00.75|-01.71",
+        "objectType": "DishSponge",
+        "position_delta_m": 0.8278,
+        "before": {
+          "objectType": "DishSponge",
+          "name": "DishSponge_2f93679b",
+          "x": -1.9376826286315918,
+          "y": 0.7303617596626282,
+          "z": -1.7105848789215088,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "DishSponge",
+          "name": "DishSponge_2f93679b",
+          "x": -1.874706506729126,
+          "y": 0.16606439650058746,
+          "z": -1.1082204580307007,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Egg|-02.04|+00.81|+01.24",
+        "objectType": "Egg",
+        "position_delta_m": 0.4659,
+        "before": {
+          "objectType": "Egg",
+          "name": "Egg_67211636",
+          "x": -2.0372567176818848,
+          "y": 0.8123354911804199,
+          "z": 1.2447012662887573,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Egg",
+          "name": "Egg_67211636",
+          "x": -2.2091784477233887,
+          "y": 0.8107078075408936,
+          "z": 0.8116629719734192,
+          "isMoving": false,
+          "isBroken": true,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Apple|-00.47|+01.15|+00.48",
+        "objectType": "Apple",
+        "position_delta_m": 0.3588,
+        "before": {
+          "objectType": "Apple",
+          "name": "Apple_3fef4551",
+          "x": -0.465153306722641,
+          "y": 1.1512254476547241,
+          "z": 0.47573748230934143,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Apple",
+          "name": "Apple_3fef4551",
+          "x": -0.19503238797187805,
+          "y": 1.1543920040130615,
+          "z": 0.7119455337524414,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "ButterKnife|-00.41|+01.11|-00.46",
+        "objectType": "ButterKnife",
+        "position_delta_m": 0.2274,
+        "before": {
+          "objectType": "ButterKnife",
+          "name": "ButterKnife_4ae287b7",
+          "x": -0.41180744767189026,
+          "y": 1.1053320169448853,
+          "z": -0.462016224861145,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "ButterKnife",
+          "name": "ButterKnife_4ae287b7",
+          "x": -0.41132089495658875,
+          "y": 1.1053310632705688,
+          "z": -0.2346048206090927,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Potato|-01.66|+00.93|-02.15",
+        "objectType": "Potato",
+        "position_delta_m": 0.1746,
+        "before": {
+          "objectType": "Potato",
+          "name": "Potato_4dee147d",
+          "x": -1.6557018756866455,
+          "y": 0.933329164981842,
+          "z": -2.150596857070923,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Potato",
+          "name": "Potato_4dee147d",
+          "x": -1.631780982017517,
+          "y": 0.9329979419708252,
+          "z": -1.977598786354065,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Knife|-01.70|+00.79|-00.22",
+        "objectType": "Knife",
+        "position_delta_m": 0.1012,
+        "before": {
+          "objectType": "Knife",
+          "name": "Knife_28c8fc57",
+          "x": -1.7018153667449951,
+          "y": 0.7908880114555359,
+          "z": -0.2227991372346878,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Knife",
+          "name": "Knife_28c8fc57",
+          "x": -1.6979939937591553,
+          "y": 0.7905059456825256,
+          "z": -0.12163638323545456,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      }
+    ],
+    "feasibility": {
+      "can_render": true,
+      "can_alter_simulator_state": true,
+      "robot_can_sense_consequence": true,
+      "changes_planning_or_task_success": true
+    },
+    "unity_side_code_required": false
+  },
+  "capture_profile": {
+    "fps": 30,
+    "substeps_per_tick": 8,
+    "hold_paused": true,
+    "time_step": 0.03333333333333333
+  },
+  "num_ticks": 40,
+  "trace_sample": [
+    {
+      "step": 0,
+      "active": false,
+      "impulse_newtons": 0.0,
+      "num_pushed": 0,
+      "num_moving": 0,
+      "newly_broken": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 4,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 6,
+      "newly_broken": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 8,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 30,
+      "newly_broken": [
+        {
+          "objectId": "Egg|-02.04|+00.81|+01.24",
+          "objectType": "Egg"
+        }
+      ],
+      "num_broken_total": 1
+    },
+    {
+      "step": 12,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 38,
+      "num_moving": 30,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 16,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 18,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 20,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 28,
+      "newly_broken": [
+        {
+          "objectId": "Bottle|+01.54|+00.89|-02.54",
+          "objectType": "Bottle"
+        }
+      ],
+      "num_broken_total": 2
+    },
+    {
+      "step": 24,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 37,
+      "num_moving": 27,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 28,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 16,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 32,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 27,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 36,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 37,
+      "num_moving": 28,
+      "newly_broken": [],
+      "num_broken_total": 2
+    }
+  ],
+  "trace_full": [
+    {
+      "step": 0,
+      "active": false,
+      "impulse_newtons": 0.0,
+      "num_pushed": 0,
+      "num_moving": 0,
+      "newly_broken": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 1,
+      "active": false,
+      "impulse_newtons": 0.0,
+      "num_pushed": 0,
+      "num_moving": 1,
+      "newly_broken": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 2,
+      "active": false,
+      "impulse_newtons": 0.0,
+      "num_pushed": 0,
+      "num_moving": 1,
+      "newly_broken": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 3,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 38,
+      "num_moving": 0,
+      "newly_broken": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 4,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 6,
+      "newly_broken": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 5,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 30,
+      "newly_broken": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 6,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 38,
+      "num_moving": 28,
+      "newly_broken": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 7,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 22,
+      "newly_broken": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 8,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 30,
+      "newly_broken": [
+        {
+          "objectId": "Egg|-02.04|+00.81|+01.24",
+          "objectType": "Egg"
+        }
+      ],
+      "num_broken_total": 1
+    },
+    {
+      "step": 9,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 38,
+      "num_moving": 30,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 10,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 18,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 11,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 29,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 12,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 38,
+      "num_moving": 30,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 13,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 23,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 14,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 28,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 15,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 38,
+      "num_moving": 29,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 16,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 18,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 17,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 29,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 18,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 38,
+      "num_moving": 30,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 19,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 20,
+      "newly_broken": [],
+      "num_broken_total": 1
+    },
+    {
+      "step": 20,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 38,
+      "num_moving": 28,
+      "newly_broken": [
+        {
+          "objectId": "Bottle|+01.54|+00.89|-02.54",
+          "objectType": "Bottle"
+        }
+      ],
+      "num_broken_total": 2
+    },
+    {
+      "step": 21,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 37,
+      "num_moving": 28,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 22,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 17,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 23,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 27,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 24,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 37,
+      "num_moving": 27,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 25,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 16,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 26,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 27,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 27,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 37,
+      "num_moving": 28,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 28,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 16,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 29,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 28,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 30,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 37,
+      "num_moving": 28,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 31,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 18,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 32,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 27,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 33,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 37,
+      "num_moving": 28,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 34,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 18,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 35,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 29,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 36,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 37,
+      "num_moving": 28,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 37,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 20,
+      "newly_broken": [],
+      "num_broken_total": 2
+    },
+    {
+      "step": 38,
+      "active": true,
+      "impulse_newtons": 6.79,
+      "num_pushed": 37,
+      "num_moving": 27,
+      "newly_broken": [
+        {
+          "objectId": "Cup|+00.37|+01.64|-02.58",
+          "objectType": "Cup"
+        }
+      ],
+      "num_broken_total": 3
+    },
+    {
+      "step": 39,
+      "active": true,
+      "impulse_newtons": 0.0,
+      "num_pushed": 36,
+      "num_moving": 26,
+      "newly_broken": [],
+      "num_broken_total": 3
+    }
+  ],
+  "frames_written": 328,
+  "video": {
+    "width": 1284,
+    "height": 480,
+    "frame_count": 328,
+    "duration": 10.933333
+  },
+  "sample_frames": [
+    "output_ai2thor/hazards/scene_earthquake_FloorPlan1_frames/frame_0081.png",
+    "output_ai2thor/hazards/scene_earthquake_FloorPlan1_frames/frame_0163.png",
+    "output_ai2thor/hazards/scene_earthquake_FloorPlan1_frames/frame_0245.png"
+  ],
+  "output_mp4": "output_ai2thor/hazards/scene_earthquake_FloorPlan1.mp4"
+}

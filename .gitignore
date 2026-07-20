@@ -34,5 +34,10 @@ BEHAVIOR-1K/*
 output/
 output2/
 
+# Local Python envs
+.venv/
+.venv-ai2thor/
+venv/
+
 # Local cached copies of BEHAVIOR-1K assets used by plotters
 .cache/

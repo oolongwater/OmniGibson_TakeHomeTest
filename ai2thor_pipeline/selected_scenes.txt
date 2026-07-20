@@ -1,0 +1,11 @@
+# Curated iTHOR floor plans (kitchen / living / bedroom / bathroom)
+FloorPlan1  # kitchen
+FloorPlan5  # kitchen
+FloorPlan10  # kitchen
+FloorPlan201  # living_room
+FloorPlan205  # living_room
+FloorPlan301  # bedroom
+FloorPlan305  # bedroom
+FloorPlan401  # bathroom
+FloorPlan405  # bathroom
+FloorPlan15  # kitchen

@@ -1,0 +1,76 @@
+{
+  "demo": "smoke_visibility",
+  "scene": "FloorPlan1",
+  "physics_backend": "None (post-processed RGB overlay; true volumetric smoke needs Unity build)",
+  "max_density": 0.85,
+  "visibility_start": 1.0,
+  "visibility_end": 0.15,
+  "visibility_trace_sample": [
+    {
+      "step": 0,
+      "density": 0.0,
+      "visibility": 1.0
+    },
+    {
+      "step": 7,
+      "density": 0.1008,
+      "visibility": 0.8992
+    },
+    {
+      "step": 14,
+      "density": 0.2017,
+      "visibility": 0.7983
+    },
+    {
+      "step": 21,
+      "density": 0.3025,
+      "visibility": 0.6975
+    },
+    {
+      "step": 28,
+      "density": 0.4034,
+      "visibility": 0.5966
+    },
+    {
+      "step": 35,
+      "density": 0.5042,
+      "visibility": 0.4958
+    },
+    {
+      "step": 42,
+      "density": 0.6051,
+      "visibility": 0.3949
+    },
+    {
+      "step": 49,
+      "density": 0.7059,
+      "visibility": 0.2941
+    },
+    {
+      "step": 56,
+      "density": 0.8068,
+      "visibility": 0.1932
+    }
+  ],
+  "feasibility": {
+    "can_render": true,
+    "can_alter_simulator_state": false,
+    "robot_can_sense_consequence": true,
+    "changes_planning_or_task_success": true
+  },
+  "unity_side_code_required": true,
+  "unity_side_note": "Volumetric smoke/particle systems require custom Unity C# in a rebuilt AI2-THOR build.",
+  "frames_written": 60,
+  "video": {
+    "width": 640,
+    "height": 480,
+    "frame_count": 60,
+    "duration": 6.0
+  },
+  "sample_frames": [
+    "output_ai2thor/hazards/smoke_FloorPlan1_frames/frame_0014.png",
+    "output_ai2thor/hazards/smoke_FloorPlan1_frames/frame_0029.png",
+    "output_ai2thor/hazards/smoke_FloorPlan1_frames/frame_0044.png"
+  ],
+  "output_mp4": "output_ai2thor/hazards/smoke_FloorPlan1.mp4"
+}

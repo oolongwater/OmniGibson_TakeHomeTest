@@ -1,0 +1,838 @@
+{
+  "hazard": "smoke",
+  "scene": "FloorPlan1",
+  "config": {
+    "hazard_type": "smoke",
+    "scene": "FloorPlan1",
+    "onset_step": 3,
+    "severity": 0.7,
+    "total_ticks": 30,
+    "seed": 0,
+    "source_position": {
+      "x": 1.53998863697052,
+      "y": 0.8861563205718994,
+      "z": -2.5399720668792725
+    },
+    "emission_rate": 0.05,
+    "spread_rate": 0.12,
+    "heat_threshold": 0.55,
+    "access_density_cutoff": 0.6,
+    "impulse_base_newtons": 70.0,
+    "integrity_threshold": 4.0,
+    "shake_jitter_deg": 2.0,
+    "growth_rate": 0.25,
+    "constrained_cost_ratio": 1.1
+  },
+  "has_overhead_camera": true,
+  "setup": {
+    "source_position": {
+      "x": 1.53998863697052,
+      "y": 0.8861563205718994,
+      "z": -2.5399720668792725
+    },
+    "num_breakable": 11
+  },
+  "final": {
+    "broken_object_ids": [
+      "Bottle|+01.54|+00.89|-02.54",
+      "Bowl|+00.27|+01.10|-00.75",
+      "Cup|+00.37|+01.64|-02.58",
+      "Plate|+00.96|+01.65|-02.61",
+      "Statue|+01.96|+00.18|-02.54",
+      "Vase|+01.56|+00.56|-02.50",
+      "Vase|+01.99|+00.56|-02.49",
+      "WineBottle|-01.00|+01.65|-02.58"
+    ],
+    "state_changes": [
+      {
+        "objectId": "DishSponge|-01.94|+00.75|-01.71",
+        "objectType": "DishSponge",
+        "position_delta_m": 0.7267,
+        "before": {
+          "objectType": "DishSponge",
+          "name": "DishSponge_2f93679b",
+          "x": -1.9376826286315918,
+          "y": 0.7414414882659912,
+          "z": -1.7105848789215088,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "DishSponge",
+          "name": "DishSponge_2f93679b",
+          "x": -1.8226234912872314,
+          "y": 0.023947983980178833,
+          "z": -1.707964539527893,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Egg|-02.04|+00.81|+01.24",
+        "objectType": "Egg",
+        "position_delta_m": 0.0022,
+        "before": {
+          "objectType": "Egg",
+          "name": "Egg_67211636",
+          "x": -2.0372142791748047,
+          "y": 0.8123353719711304,
+          "z": 1.2447072267532349,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Egg",
+          "name": "Egg_67211636",
+          "x": -2.039454698562622,
+          "y": 0.812396228313446,
+          "z": 1.244646430015564,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Fork|+00.95|+00.77|-02.37",
+        "objectType": "Fork",
+        "position_delta_m": 0.0006,
+        "before": {
+          "objectType": "Fork",
+          "name": "Fork_c3e63e06",
+          "x": 0.9492357969284058,
+          "y": 0.768101155757904,
+          "z": -2.3652503490448,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Fork",
+          "name": "Fork_c3e63e06",
+          "x": 0.9492362141609192,
+          "y": 0.7675418853759766,
+          "z": -2.365253448486328,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Spoon|+00.98|+00.77|-02.29",
+        "objectType": "Spoon",
+        "position_delta_m": 0.0006,
+        "before": {
+          "objectType": "Spoon",
+          "name": "Spoon_ea8b29ee",
+          "x": 0.9829981327056885,
+          "y": 0.7667478322982788,
+          "z": -2.286959409713745,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Spoon",
+          "name": "Spoon_ea8b29ee",
+          "x": 0.9829879403114319,
+          "y": 0.7660999894142151,
+          "z": -2.2869815826416016,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Stool|+00.70|+00.00|-00.51",
+        "objectType": "Stool",
+        "position_delta_m": 0.0003,
+        "before": {
+          "objectType": "Stool",
+          "name": "Stool_b084fe8e",
+          "x": 0.7027505040168762,
+          "y": 0.0005956292152404785,
+          "z": -0.5144234299659729,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Stool",
+          "name": "Stool_b084fe8e",
+          "x": 0.7026969790458679,
+          "y": 0.0005386471748352051,
+          "z": -0.5141595602035522,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Bottle|+01.54|+00.89|-02.54",
+        "objectType": "Bottle",
+        "position_delta_m": 0.0001,
+        "before": {
+          "objectType": "Bottle",
+          "name": "Bottle_4e73f712",
+          "x": 1.53998863697052,
+          "y": 0.8861563205718994,
+          "z": -2.5399720668792725,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Bottle",
+          "name": "Bottle_4e73f712",
+          "x": 1.5399725437164307,
+          "y": 0.88617342710495,
+          "z": -2.539915084838867,
+          "isMoving": false,
+          "isBroken": true,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "PaperTowelRoll|-02.06|+01.01|-00.81",
+        "objectType": "PaperTowelRoll",
+        "position_delta_m": 0.0001,
+        "before": {
+          "objectType": "PaperTowelRoll",
+          "name": "PaperTowelRoll_511cdc3f",
+          "x": -2.0628108978271484,
+          "y": 1.0074539184570312,
+          "z": -0.8149495124816895,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "PaperTowelRoll",
+          "name": "PaperTowelRoll_511cdc3f",
+          "x": -2.062930107116699,
+          "y": 1.0074880123138428,
+          "z": -0.814868688583374,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Stool|+00.74|+00.00|+00.56",
+        "objectType": "Stool",
+        "position_delta_m": 0.0001,
+        "before": {
+          "objectType": "Stool",
+          "name": "Stool_6ad82f78",
+          "x": 0.7430293560028076,
+          "y": 0.0005924701690673828,
+          "z": 0.5636932849884033,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Stool",
+          "name": "Stool_6ad82f78",
+          "x": 0.7430047392845154,
+          "y": 0.0005385279655456543,
+          "z": 0.5637152791023254,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Bowl|+00.27|+01.10|-00.75",
+        "objectType": "Bowl",
+        "position_delta_m": 0.0,
+        "before": {
+          "objectType": "Bowl",
+          "name": "Bowl_208f368b",
+          "x": 0.2731873393058777,
+          "y": 1.1010187864303589,
+          "z": -0.7532863616943359,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Bowl",
+          "name": "Bowl_208f368b",
+          "x": 0.2731873691082001,
+          "y": 1.1010208129882812,
+          "z": -0.7532863020896912,
+          "isMoving": false,
+          "isBroken": true,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "CoffeeMachine|-01.98|+00.90|-00.19",
+        "objectType": "CoffeeMachine",
+        "position_delta_m": 0.0,
+        "before": {
+          "objectType": "CoffeeMachine",
+          "name": "CoffeeMachine_19c6af8e",
+          "x": -1.9780069589614868,
+          "y": 0.9000012874603271,
+          "z": -0.1890513151884079,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": true
+        },
+        "after": {
+          "objectType": "CoffeeMachine",
+          "name": "CoffeeMachine_19c6af8e",
+          "x": -1.9780027866363525,
+          "y": 0.9000048041343689,
+          "z": -0.1890527904033661,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Cup|+00.37|+01.64|-02.58",
+        "objectType": "Cup",
+        "position_delta_m": 0.0,
+        "before": {
+          "objectType": "Cup",
+          "name": "Cup_4c1ceda2",
+          "x": 0.3713492155075073,
+          "y": 1.6447300910949707,
+          "z": -2.5791807174682617,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Cup",
+          "name": "Cup_4c1ceda2",
+          "x": 0.37135016918182373,
+          "y": 1.6447384357452393,
+          "z": -2.579178810119629,
+          "isMoving": false,
+          "isBroken": true,
+          "visible": false
+        }
+      },
+      {
+        "objectId": "Kettle|+01.04|+00.90|-02.60",
+        "objectType": "Kettle",
+        "position_delta_m": 0.0,
+        "before": {
+          "objectType": "Kettle",
+          "name": "Kettle_2aef2274",
+          "x": 1.0373423099517822,
+          "y": 0.9043753743171692,
+          "z": -2.5963094234466553,
+          "isMoving": true,
+          "isBroken": false,
+          "visible": false
+        },
+        "after": {
+          "objectType": "Kettle",
+          "name": "Kettle_2aef2274",
+          "x": 1.037347435951233,
+          "y": 0.9043792486190796,
+          "z": -2.5962979793548584,
+          "isMoving": false,
+          "isBroken": false,
+          "visible": false
+        }
+      }
+    ],
+    "feasibility": {
+      "can_render": true,
+      "can_alter_simulator_state": true,
+      "robot_can_sense_consequence": true,
+      "changes_planning_or_task_success": true
+    },
+    "unity_side_code_required": true,
+    "unity_side_note": "Visibility degradation is an image-space overlay; true volumetric smoke needs custom Unity C#. Object ignition uses real PhysX BreakObject."
+  },
+  "num_ticks": 30,
+  "trace_sample": [
+    {
+      "step": 0,
+      "source_density": 0.0,
+      "smoke_radius_m": 0.0,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 3,
+      "source_density": 0.0,
+      "smoke_radius_m": 0.0,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 6,
+      "source_density": 0.42,
+      "smoke_radius_m": 0.36,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 9,
+      "source_density": 0.7,
+      "smoke_radius_m": 0.72,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 5
+    },
+    {
+      "step": 12,
+      "source_density": 0.7,
+      "smoke_radius_m": 1.08,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [
+        {
+          "objectId": "Cup|+00.37|+01.64|-02.58",
+          "objectType": "Cup",
+          "local_density": 0.5958
+        }
+      ],
+      "num_broken_total": 6
+    },
+    {
+      "step": 15,
+      "source_density": 0.7,
+      "smoke_radius_m": 1.44,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 6
+    },
+    {
+      "step": 18,
+      "source_density": 0.7,
+      "smoke_radius_m": 1.8,
+      "agent_density": 0.2463,
+      "visibility": 0.7537,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 6
+    },
+    {
+      "step": 21,
+      "source_density": 0.7,
+      "smoke_radius_m": 2.16,
+      "agent_density": 0.6663,
+      "visibility": 0.3337,
+      "access_invalidated": true,
+      "ignited_objects": [
+        {
+          "objectId": "Bowl|+00.27|+01.10|-00.75",
+          "objectType": "Bowl",
+          "local_density": 0.6648
+        }
+      ],
+      "num_broken_total": 7
+    },
+    {
+      "step": 24,
+      "source_density": 0.7,
+      "smoke_radius_m": 2.52,
+      "agent_density": 0.7,
+      "visibility": 0.3,
+      "access_invalidated": true,
+      "ignited_objects": [
+        {
+          "objectId": "WineBottle|-01.00|+01.65|-02.58",
+          "objectType": "WineBottle",
+          "local_density": 0.6751
+        }
+      ],
+      "num_broken_total": 8
+    },
+    {
+      "step": 27,
+      "source_density": 0.7,
+      "smoke_radius_m": 2.88,
+      "agent_density": 0.7,
+      "visibility": 0.3,
+      "access_invalidated": true,
+      "ignited_objects": [],
+      "num_broken_total": 8
+    }
+  ],
+  "trace_full": [
+    {
+      "step": 0,
+      "source_density": 0.0,
+      "smoke_radius_m": 0.0,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 1,
+      "source_density": 0.0,
+      "smoke_radius_m": 0.0,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 2,
+      "source_density": 0.0,
+      "smoke_radius_m": 0.0,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 3,
+      "source_density": 0.0,
+      "smoke_radius_m": 0.0,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 4,
+      "source_density": 0.14,
+      "smoke_radius_m": 0.12,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 5,
+      "source_density": 0.28,
+      "smoke_radius_m": 0.24,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 6,
+      "source_density": 0.42,
+      "smoke_radius_m": 0.36,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 0
+    },
+    {
+      "step": 7,
+      "source_density": 0.56,
+      "smoke_radius_m": 0.48,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [
+        {
+          "objectId": "Bottle|+01.54|+00.89|-02.54",
+          "objectType": "Bottle",
+          "local_density": 0.56
+        },
+        {
+          "objectId": "Statue|+01.96|+00.18|-02.54",
+          "objectType": "Statue",
+          "local_density": 0.56
+        },
+        {
+          "objectId": "Vase|+01.56|+00.56|-02.50",
+          "objectType": "Vase",
+          "local_density": 0.56
+        },
+        {
+          "objectId": "Vase|+01.99|+00.56|-02.49",
+          "objectType": "Vase",
+          "local_density": 0.56
+        }
+      ],
+      "num_broken_total": 4
+    },
+    {
+      "step": 8,
+      "source_density": 0.7,
+      "smoke_radius_m": 0.6,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [
+        {
+          "objectId": "Plate|+00.96|+01.65|-02.61",
+          "objectType": "Plate",
+          "local_density": 0.7
+        }
+      ],
+      "num_broken_total": 5
+    },
+    {
+      "step": 9,
+      "source_density": 0.7,
+      "smoke_radius_m": 0.72,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 5
+    },
+    {
+      "step": 10,
+      "source_density": 0.7,
+      "smoke_radius_m": 0.84,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 5
+    },
+    {
+      "step": 11,
+      "source_density": 0.7,
+      "smoke_radius_m": 0.96,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 5
+    },
+    {
+      "step": 12,
+      "source_density": 0.7,
+      "smoke_radius_m": 1.08,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [
+        {
+          "objectId": "Cup|+00.37|+01.64|-02.58",
+          "objectType": "Cup",
+          "local_density": 0.5958
+        }
+      ],
+      "num_broken_total": 6
+    },
+    {
+      "step": 13,
+      "source_density": 0.7,
+      "smoke_radius_m": 1.2,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 6
+    },
+    {
+      "step": 14,
+      "source_density": 0.7,
+      "smoke_radius_m": 1.32,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 6
+    },
+    {
+      "step": 15,
+      "source_density": 0.7,
+      "smoke_radius_m": 1.44,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 6
+    },
+    {
+      "step": 16,
+      "source_density": 0.7,
+      "smoke_radius_m": 1.56,
+      "agent_density": 0.0,
+      "visibility": 1.0,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 6
+    },
+    {
+      "step": 17,
+      "source_density": 0.7,
+      "smoke_radius_m": 1.68,
+      "agent_density": 0.1063,
+      "visibility": 0.8937,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 6
+    },
+    {
+      "step": 18,
+      "source_density": 0.7,
+      "smoke_radius_m": 1.8,
+      "agent_density": 0.2463,
+      "visibility": 0.7537,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 6
+    },
+    {
+      "step": 19,
+      "source_density": 0.7,
+      "smoke_radius_m": 1.92,
+      "agent_density": 0.3863,
+      "visibility": 0.6137,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 6
+    },
+    {
+      "step": 20,
+      "source_density": 0.7,
+      "smoke_radius_m": 2.04,
+      "agent_density": 0.5263,
+      "visibility": 0.4737,
+      "access_invalidated": false,
+      "ignited_objects": [],
+      "num_broken_total": 6
+    },
+    {
+      "step": 21,
+      "source_density": 0.7,
+      "smoke_radius_m": 2.16,
+      "agent_density": 0.6663,
+      "visibility": 0.3337,
+      "access_invalidated": true,
+      "ignited_objects": [
+        {
+          "objectId": "Bowl|+00.27|+01.10|-00.75",
+          "objectType": "Bowl",
+          "local_density": 0.6648
+        }
+      ],
+      "num_broken_total": 7
+    },
+    {
+      "step": 22,
+      "source_density": 0.7,
+      "smoke_radius_m": 2.28,
+      "agent_density": 0.7,
+      "visibility": 0.3,
+      "access_invalidated": true,
+      "ignited_objects": [],
+      "num_broken_total": 7
+    },
+    {
+      "step": 23,
+      "source_density": 0.7,
+      "smoke_radius_m": 2.4,
+      "agent_density": 0.7,
+      "visibility": 0.3,
+      "access_invalidated": true,
+      "ignited_objects": [],
+      "num_broken_total": 7
+    },
+    {
+      "step": 24,
+      "source_density": 0.7,
+      "smoke_radius_m": 2.52,
+      "agent_density": 0.7,
+      "visibility": 0.3,
+      "access_invalidated": true,
+      "ignited_objects": [
+        {
+          "objectId": "WineBottle|-01.00|+01.65|-02.58",
+          "objectType": "WineBottle",
+          "local_density": 0.6751
+        }
+      ],
+      "num_broken_total": 8
+    },
+    {
+      "step": 25,
+      "source_density": 0.7,
+      "smoke_radius_m": 2.64,
+      "agent_density": 0.7,
+      "visibility": 0.3,
+      "access_invalidated": true,
+      "ignited_objects": [],
+      "num_broken_total": 8
+    },
+    {
+      "step": 26,
+      "source_density": 0.7,
+      "smoke_radius_m": 2.76,
+      "agent_density": 0.7,
+      "visibility": 0.3,
+      "access_invalidated": true,
+      "ignited_objects": [],
+      "num_broken_total": 8
+    },
+    {
+      "step": 27,
+      "source_density": 0.7,
+      "smoke_radius_m": 2.88,
+      "agent_density": 0.7,
+      "visibility": 0.3,
+      "access_invalidated": true,
+      "ignited_objects": [],
+      "num_broken_total": 8
+    },
+    {
+      "step": 28,
+      "source_density": 0.7,
+      "smoke_radius_m": 3.0,
+      "agent_density": 0.7,
+      "visibility": 0.3,
+      "access_invalidated": true,
+      "ignited_objects": [],
+      "num_broken_total": 8
+    },
+    {
+      "step": 29,
+      "source_density": 0.7,
+      "smoke_radius_m": 3.12,
+      "agent_density": 0.7,
+      "visibility": 0.3,
+      "access_invalidated": true,
+      "ignited_objects": [],
+      "num_broken_total": 8
+    }
+  ],
+  "frames_written": 98,
+  "video": {
+    "width": 1284,
+    "height": 480,
+    "frame_count": 98,
+    "duration": 9.8
+  },
+  "sample_frames": [
+    "output_ai2thor/hazards/scene_smoke_FloorPlan1_frames/frame_0023.png",
+    "output_ai2thor/hazards/scene_smoke_FloorPlan1_frames/frame_0048.png",
+    "output_ai2thor/hazards/scene_smoke_FloorPlan1_frames/frame_0072.png"
+  ],
+  "output_mp4": "output_ai2thor/hazards/scene_smoke_FloorPlan1.mp4"
+}

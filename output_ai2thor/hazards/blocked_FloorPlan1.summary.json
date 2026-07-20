@@ -1,0 +1,44 @@
+{
+  "demo": "blocked_passage",
+  "scene": "FloorPlan1",
+  "physics_backend": "Unity PhysX via SetObjectPoses + AdvancePhysicsStep",
+  "agent_start": {
+    "position": {
+      "x": -1.0,
+      "y": 0.900999128818512,
+      "z": 1.0
+    },
+    "yaw_deg": 0.0
+  },
+  "blocker_object_type": "Stool",
+  "blocker_position": {
+    "x": -1.0,
+    "y": 0.0005868077278137207,
+    "z": 1.35
+  },
+  "moveahead_before": true,
+  "moveahead_after": false,
+  "passage_blocked": true,
+  "reachable_count_before": 1007,
+  "reachable_count_after": 1069,
+  "feasibility": {
+    "can_render": true,
+    "can_alter_simulator_state": true,
+    "robot_can_sense_consequence": true,
+    "changes_planning_or_task_success": true
+  },
+  "unity_side_code_required": false,
+  "frames_written": 10,
+  "video": {
+    "width": 640,
+    "height": 480,
+    "frame_count": 10,
+    "duration": 1.0
+  },
+  "sample_frames": [
+    "output_ai2thor/hazards/blocked_FloorPlan1_frames/frame_0001.png",
+    "output_ai2thor/hazards/blocked_FloorPlan1_frames/frame_0004.png",
+    "output_ai2thor/hazards/blocked_FloorPlan1_frames/frame_0006.png"
+  ],
+  "output_mp4": "output_ai2thor/hazards/blocked_FloorPlan1.mp4"
+}
