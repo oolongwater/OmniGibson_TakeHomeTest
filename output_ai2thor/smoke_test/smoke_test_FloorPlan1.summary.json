@@ -1,0 +1,57 @@
+{
+  "task": "SIM-01",
+  "timestamp_utc": "2026-07-21T00:18:22.527839+00:00",
+  "scene": "FloorPlan1",
+  "environment": {
+    "python_version": "3.12.3",
+    "python_implementation": "CPython",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "machine": "arm64",
+    "ai2thor_version": "5.0.0",
+    "unity_commit_id": "f0825767cd50d69f666c7f282e54abfe58f1e917",
+    "expected_ai2thor": "5.0.0",
+    "expected_commit": "f0825767cd50d69f666c7f282e54abfe58f1e917",
+    "expected_python": [
+      3,
+      12
+    ]
+  },
+  "reset_success": true,
+  "actions": [
+    {
+      "action": "RotateRight",
+      "success": true
+    },
+    {
+      "action": "MoveAhead",
+      "success": true
+    },
+    {
+      "action": "RotateLeft",
+      "success": true
+    },
+    {
+      "action": "Pass",
+      "success": true
+    }
+  ],
+  "frames_written": 4,
+  "frame_shape": [
+    480,
+    640,
+    3
+  ],
+  "video_fps": 10.0,
+  "video": {
+    "width": 640,
+    "height": 480,
+    "frame_count": 4,
+    "duration": 0.4
+  },
+  "output_mp4": "output_ai2thor/smoke_test/smoke_test_FloorPlan1.mp4",
+  "output_log": "output_ai2thor/smoke_test/smoke_test_FloorPlan1.log",
+  "sample_frames": [
+    "output_ai2thor/smoke_test/smoke_test_FloorPlan1_frames/frame_0000.png"
+  ],
+  "status": "pass"
+}

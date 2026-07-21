@@ -25,19 +25,24 @@ Thumbs.db
 
 # Logs
 *.log
-
-# Cloned dependency (separate repo, ~16 GB) — public README is tracked; rest stays local
-BEHAVIOR-1K/*
-!BEHAVIOR-1K/README.md
-
-# Generated scene-graph outputs (images + JSON)
-output/
-output2/
+!output_ai2thor/smoke_test/*.log
 
 # Local Python envs
 .venv/
 .venv-ai2thor/
 venv/
 
-# Local cached copies of BEHAVIOR-1K assets used by plotters
+# Cloned dependency (separate repo)
+BEHAVIOR-1K/
+
+# Generated outputs (except tracked hazard + smoke-test artifacts)
+output/
+output2/
+output_ai2thor/*
+!output_ai2thor/hazards/
+!output_ai2thor/hazards/**
+!output_ai2thor/smoke_test/
+!output_ai2thor/smoke_test/**
+
+# Local caches
 .cache/

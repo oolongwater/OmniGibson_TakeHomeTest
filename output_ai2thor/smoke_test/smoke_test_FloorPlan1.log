@@ -1,0 +1,14 @@
+Python:  3.12.3 (arm64)
+ai2thor: 5.0.0
+Unity:   f0825767cd50d69f666c7f282e54abfe58f1e917
+Scene: FloorPlan1
+Resolution: 640x480  headless=False
+Reset: lastActionSuccess=True
+Step RotateRight: lastActionSuccess=True
+Step MoveAhead: lastActionSuccess=True
+Step RotateLeft: lastActionSuccess=True
+Step Pass: lastActionSuccess=True
+Frames written: 4
+Frame shape: [480, 640, 3]
+Video probe: {'width': 640, 'height': 480, 'frame_count': 4, 'duration': 0.4}
+PASS: reset/step/render smoke test
